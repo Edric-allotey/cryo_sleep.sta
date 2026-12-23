@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">CryoBag</string>
+
+    <string name="nav_engine">Engine</string>
+    <string name="nav_forge">Forge</string>
+    <string name="nav_docs">Docs</string>
+    <string name="nav_analyze">Analyze</string>
+
+    <string name="action_copy">Copy</string>
+    <string name="action_copied">Copied to clipboard</string>
+    <string name="action_share">Share</string>
+    <string name="action_export_zip">Export Repo .zip</string>
+    <string name="cd_hero_laptop">Matte slate laptop resting in a protective sleeve with cool cyan rim light</string>
+    <string name="cd_app_logo">CryoBag Windhawk Auto Bag Mode emblem</string>
+</resources>

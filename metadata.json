@@ -1,0 +1,6 @@
+{
+  "name": "CryoBag",
+  "description": "Windhawk Auto-Bag-Mode C++ mod forge, 6-signal enclosure fusion tester, repo documentation review workbench, and AI sensor/power log forensics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
